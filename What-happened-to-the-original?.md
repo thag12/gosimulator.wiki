@@ -1,0 +1,1 @@
+So I'm super curious if Niantic finally got to this project. Anybody have some insight? I couldn't find anything by Google.
